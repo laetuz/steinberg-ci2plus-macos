@@ -1,0 +1,7 @@
+build/
+dist/
+probe_ci2
+test_tone
+.DS_Store
+*.tar.gz
+*.sha256

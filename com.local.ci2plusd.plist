@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.local.ci2plusd</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/local/bin/ci2plusd</string>
+	</array>
+	<key>ProcessType</key>
+	<string>Interactive</string>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>StandardOutPath</key>
+	<string>/tmp/ci2plusd.log</string>
+	<key>StandardErrorPath</key>
+	<string>/tmp/ci2plusd.log</string>
+</dict>
+</plist>
